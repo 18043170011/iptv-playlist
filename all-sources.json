@@ -68,6 +68,10 @@
   ],
   "lives": [
     {
+      "name": "APTV 官方源(aptv代理·亲测)",
+      "url": "https://gh.aptv.app/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+    },
+    {
       "name": "iptv-org 中国",
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
     },
@@ -82,10 +86,6 @@
     {
       "name": "iptv-org 台湾",
       "url": "https://iptv-org.github.io/iptv/countries/tw.m3u"
-    },
-    {
-      "name": "APTV 官方测试源",
-      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
     },
     {
       "name": "Guovin 聚合",
