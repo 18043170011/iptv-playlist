@@ -1,0 +1,154 @@
+{
+  "name": "LibreTV 本机实测源（2026-12-27）",
+  "sites": [
+    {
+      "key": "vod00",
+      "name": "非凡资源",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "vod01",
+      "name": "蕃茄资源",
+      "api": "https://fqzy.me/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "vod02",
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "vod03",
+      "name": "蜜源",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "vod04",
+      "name": "红牛资源",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "vod05",
+      "name": "金鹰资源",
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "vod06",
+      "name": "优质资源",
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "vod07",
+      "name": "lsb资源",
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "iptv-org 中国",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+    },
+    {
+      "name": "iptv-org 中文",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u"
+    },
+    {
+      "name": "iptv-org 香港",
+      "url": "https://iptv-org.github.io/iptv/countries/hk.m3u"
+    },
+    {
+      "name": "iptv-org 台湾",
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u"
+    },
+    {
+      "name": "APTV 官方测试源",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+    },
+    {
+      "name": "Guovin 聚合",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+    },
+    {
+      "name": "虎牙一起看",
+      "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@refs/heads/master/m3u/yqk.m3u"
+    },
+    {
+      "name": "YY 轮播",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u"
+    },
+    {
+      "name": "咪咕 TV",
+      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA"
+    },
+    {
+      "name": "广播电台",
+      "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/radio.m3u"
+    },
+    {
+      "name": "世界杯",
+      "url": "https://ztha.top/TVBox/lib/fwc.m3u"
+    },
+    {
+      "name": "iptv-org 日本",
+      "url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
+    },
+    {
+      "name": "iptv-org 韩国",
+      "url": "https://iptv-org.github.io/iptv/countries/kr.m3u"
+    },
+    {
+      "name": "iptv-org 美国",
+      "url": "https://iptv-org.github.io/iptv/countries/us.m3u"
+    },
+    {
+      "name": "iptv-org 德国",
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u"
+    },
+    {
+      "name": "iptv-org 法国",
+      "url": "https://iptv-org.github.io/iptv/countries/fr.m3u"
+    },
+    {
+      "name": "iptv-org 加拿大",
+      "url": "https://iptv-org.github.io/iptv/countries/ca.m3u"
+    },
+    {
+      "name": "iptv-org 澳大利亚",
+      "url": "https://iptv-org.github.io/iptv/countries/au.m3u"
+    },
+    {
+      "name": "iptv-org 俄罗斯",
+      "url": "https://iptv-org.github.io/iptv/countries/ru.m3u"
+    }
+  ],
+  "parses": [
+    {
+      "name": "默认",
+      "type": 1,
+      "url": ""
+    }
+  ]
+}
