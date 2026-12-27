@@ -1,0 +1,72 @@
+iPad aptv 单源清单（含用户亲测源置顶）
+==============================================
+
+【亲测可用·推荐】
+APTV 官方源（aptv 代理，亲测流畅）
+https://gh.aptv.app/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+
+【中文 / 国内频道（推荐优先添加）】
+iptv-org 中国（164台）
+https://iptv-org.github.io/iptv/countries/cn.m3u
+
+iptv-org 中文（250台）
+https://iptv-org.github.io/iptv/languages/zho.m3u
+
+iptv-org 香港（25台）
+https://iptv-org.github.io/iptv/countries/hk.m3u
+
+iptv-org 台湾（36台）
+https://iptv-org.github.io/iptv/countries/tw.m3u
+
+APTV 官方测试源（122台）
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+
+Guovin 聚合（1619台）
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+
+虎牙一起看（811台）
+https://cdn.jsdelivr.net/gh/Kimentanm/aptv@refs/heads/master/m3u/yqk.m3u
+
+YY 轮播（541台）
+https://sub.ottiptv.cc/yylunbo.m3u
+
+咪咕 TV（6台）
+https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA
+
+广播电台（713台）
+https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/radio.m3u
+
+【体育 / 国际】
+世界杯（85台）
+https://ztha.top/TVBox/lib/fwc.m3u
+
+iptv-org 日本（16台）
+https://iptv-org.github.io/iptv/countries/jp.m3u
+
+iptv-org 韩国（72台）
+https://iptv-org.github.io/iptv/countries/kr.m3u
+
+iptv-org 美国（1561台）
+https://iptv-org.github.io/iptv/countries/us.m3u
+
+iptv-org 德国（282台）
+https://iptv-org.github.io/iptv/countries/de.m3u
+
+iptv-org 法国（245台）
+https://iptv-org.github.io/iptv/countries/fr.m3u
+
+iptv-org 加拿大（275台）
+https://iptv-org.github.io/iptv/countries/ca.m3u
+
+iptv-org 澳大利亚（72台）
+https://iptv-org.github.io/iptv/countries/au.m3u
+
+iptv-org 俄罗斯（426台）
+https://iptv-org.github.io/iptv/countries/ru.m3u
+
+aptv 支持 iCloud 同步：如果 Mac 上的 aptv 已经配好直播源并登录了同一 Apple ID，
+在 iPad 的 aptv 里开启 iCloud 同步，配置会自动过来，无需逐条添加。
+
+- 即使 aptv 直连，流量仍然走 iPhone 蜂窝数据（iPad 只能经热点上网）；
+  省掉的是 iPad↔Mac mini 这一跳 Wi-Fi 中继和 Mac mini 的服务端代理，延迟和超时会明显减少。
+- 点播（电影/剧集搜索）aptv 不支持，继续用 LibreTV；直播用 aptv 直连即可。
